@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria Patitas Felices</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🐾 Patitas Felices</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#chatbot">Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Bienvenido a nuestra Veterinaria</h2>
+                <p>Cuidamos de tus mascotas como si fueran nuestras</p>
+                <a href="#contacto" class="btn-primary">Agenda tu Cita</a>
+            </div>
+        </section>
+
+        <section id="servicios" class="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">🩺</div>
+                    <h3>Consultas Generales</h3>
+                    <p>Atención completa para tu mascota con nuestros veterinarios certificados.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">💉</div>
+                    <h3>Vacunas</h3>
+                    <p>Todas las vacunas necesarias para mantener a tu mascota sana y protegida.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">✂️</div>
+                    <h3>Peluquería</h3>
+                    <p>Baño, corte de pelo y limpieza para que tu mascota se vea hermosa.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🏥</div>
+                    <h3>Cirugía</h3>
+                    <p>Procedimientos quirúrgicos con equipamiento moderno y seguro.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contáctanos</h2>
+            <div class="contacto-container">
+                <div class="info-contacto">
+                    <h3>Información de Contacto</h3>
+                    <p><strong>Dirección:</strong> Calle Principal #123, Colonia Centro</p>
+                    <p><strong>Teléfono:</strong> 555-5678</p>
+                    <p><strong>Horario:</strong> Lunes a Viernes 8:00 - 20:00</p>
+                    <p><strong>Sábados:</strong> 9:00 - 14:00</p>
+                </div>
+                <form id="contactoForm" class="form-contacto">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="chatbot" class="chatbot-section">
+            <h2>Asistente Virtual</h2>
+            <p>¿Tienes preguntas? Nuestro chatbot está aquí para ayudarte.</p>
+            <div class="chatbot-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <p>¡Hola! Soy el asistente de Patitas Felices. ¿En qué puedo ayudarte hoy?</p>
+                    </div>
+                </div>
+                <div class="chat-input-container">
+                    <input type="text" id="chatInput" placeholder="Escribe tu mensaje..." autocomplete="off">
+                    <button id="sendBtn" class="btn-chat">Enviar</button>
+                </div>
+                <div class="chat-sugerencias">
+                    <p>Sugerencias:</p>
+                    <button onclick="enviarSugerencia('¿Cuál es el horario de atención?')">Horario</button>
+                    <button onclick="enviarSugerencia('¿Qué servicios ofrecen?')">Servicios</button>
+                    <button onclick="enviarSugerencia('¿Cuánto cuesta una consulta?')">Precios</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Veterinaria Patitas Felices. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="/static/js/chatbot.js"></script>
+</body>
+</html>
